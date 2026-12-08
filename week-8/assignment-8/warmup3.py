@@ -1,10 +1,10 @@
 
 import os
 
-path = os.path.join("..", "data", "missing.txt")
+path = os.path.join("data", "missing.txt")
 
 try:
-    with open("../data/missing.txt", "r") as file:
+    with open(path, "r") as file:
         content = file.read()
         print(content)
 except FileNotFoundError:
